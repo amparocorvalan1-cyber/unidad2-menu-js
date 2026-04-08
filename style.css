@@ -6,7 +6,7 @@ body {
     font-size: 12px; /* contenido tamaño 12 */
 }
 
-/* HEADER */
+
 header {
     text-align: center;
     padding: 90px 20px 60px;
@@ -21,20 +21,20 @@ h1 {
     text-align: center; /* centrar título */
 }
 
-/* TEXTO HEADER */
+
 header p {
     margin-top: 10px;
     font-size: 12px;
 }
 
-/* SECCIONES */
+
 section {
     max-width: 850px;
     margin: auto;
     padding: 70px 20px;
 }
 
-/* CARDS */
+
 .card {
     border: 1px solid #eee;
     padding: 35px;
@@ -42,30 +42,29 @@ section {
     margin-bottom: 40px;
 }
 
-/* TITULOS SECUNDARIOS */
+
 h2 {
     font-family: Arial, sans-serif;
     font-size: 16px;
 }
 
-/* LISTAS */
+
 ul {
     padding-left: 20px;
 }
 
-/* MULTIMEDIA */
 img, video {
     width: 100%;
     border-radius: 12px;
     margin-top: 20px;
 }
 
-/* CENTRAR */
+
 .center {
     text-align: center;
 }
 
-/* BOTÓN */
+
 .btn {
     display: inline-block;
     margin-top: 15px;
@@ -76,7 +75,7 @@ img, video {
     border-radius: 30px;
 }
 
-/* FOOTER */
+
 footer {
     text-align: center;
     padding: 50px;
